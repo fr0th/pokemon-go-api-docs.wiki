@@ -8,17 +8,20 @@ This gets an authentication token from Nintendo with the PTC username 'username'
 # Endpoints:
 
 There are currently only two API endpoints (expect many more in the immediate future)
-
-### Get authentication token from the server:
+### Auth Token
+Get authentication token from the server:
 
 Send a GET request to with authentication headers to:
 
 `http://pokemongoapi.app/api/gettoken`
 
 This will return an authentication token from the Pokemon go servers
+
 Example response:
 
 `{"token":"TGT-4078970-GBgGIN**************usnc7DXlIl5c4IQkAbSGskETZ6fMm-sso.pokemon.com"}`
+
+### Profile information
 
 Getting a players profile information:
 
